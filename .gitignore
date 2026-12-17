@@ -1,0 +1,19 @@
+node_modules/
+.DS_Store
+.env
+.env.production
+.env.local
+*.log
+
+# runtime data
+backend/data/
+backend/dist/
+backend/coverage/
+frontend/.next/
+frontend/out/
+
+# deploy artifacts
+deploy/logs/*
+!deploy/logs/.gitkeep
+deploy/backups/*
+!deploy/backups/.gitkeep

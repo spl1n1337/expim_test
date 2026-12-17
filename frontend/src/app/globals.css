@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 150 14% 7%;
+    --foreground: 140 20% 93%;
+    --card: 150 16% 10%;
+    --card-foreground: 140 20% 93%;
+    --popover: 150 16% 10%;
+    --popover-foreground: 140 20% 93%;
+    --primary: 152 62% 52%;
+    --primary-foreground: 152 80% 8%;
+    --secondary: 150 12% 16%;
+    --secondary-foreground: 140 20% 93%;
+    --muted: 150 10% 15%;
+    --muted-foreground: 145 12% 62%;
+    --accent: 150 12% 18%;
+    --accent-foreground: 140 20% 93%;
+    --destructive: 8 70% 58%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 150 10% 20%;
+    --input: 150 10% 20%;
+    --ring: 152 62% 52%;
+    --radius: 0.75rem;
+    --warning: 36 70% 67%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    background-image:
+      radial-gradient(1100px 520px at 8% -12%, hsl(152 62% 52% / 0.12), transparent 55%),
+      radial-gradient(800px 420px at 100% 0%, hsl(36 70% 67% / 0.08), transparent 50%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+
+  /* Native number spinner fallback (Firefox / older WebKit) */
+  input[type='number'] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+  }
+
+  input[type='number']::-webkit-outer-spin-button,
+  input[type='number']::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+}
